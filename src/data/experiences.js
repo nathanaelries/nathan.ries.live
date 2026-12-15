@@ -5,9 +5,11 @@ export const experiences = [
     location: "Tullahoma, TN (Remote)",
     period: "2023 to Present",
     summary:
-      "Build, deploy, and harden the VenioOne eDiscovery platform across dev, validation, and production, including an FBI-hosted environment.",
+      "Build, deploy, and harden Windows and Linux infrastructure for VenioOne across development, validation, and production.",
     highlights: [
-      "Built and upgraded VenioOne environments with automated install/patch/config procedures, standardizing deployment and reducing manual error.",
+      "Manage the Azure Windows VM lifecycle, from standard images and provisioning to domain integration, patching, and retirement.",
+      "Coordinate Windows Server patching with AWS Systems Manager, including staged rollout, restart planning, and post-update checks of IIS, services, and pending reboots.",
+      "Build repeatable installation and configuration procedures for Windows Server, IIS, and SQL Server. Document validation, rollback, and recovery steps.",
       "Designed and shipped a custom NSRL database upgrade tool and a PowerShell automation suite covering AD/vault mapping, staged credential rotation, and auditing.",
       "Migrated a proprietary identity tool to open-source PWM running in Docker on existing Linux infrastructure. Retired the legacy server, cut recurring spend, established a repeatable proprietary-to-self-hosted pattern.",
       "Led a 53-action privileged-access offboarding across 7 systems (AWS IAM, EC2, VPN, vault, AD, SSL/DNS).",
