@@ -1,0 +1,18 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+---
+<MainLayout title="Front Doorbell Recording | Nathanael Ries" description="How Front Doorbell Recording uses Google Nest events to save private clips for household members.">
+  <article class="max-w-3xl mx-auto px-6 py-16 sm:py-24">
+    <p class="text-sm font-semibold tracking-widest uppercase text-indigo-700 mb-4">Household application</p>
+    <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight text-gray-900">Front Doorbell Recording</h1>
+    <p class="mt-6 text-xl leading-8 text-gray-700">I built this app so my household can check the front door live and review short clips after a visitor leaves.</p>
+    <div class="prose prose-indigo mt-10">
+      <h2>How it works</h2>
+      <p>The owner connects the front doorbell through Google Nest and grants permission to receive camera events, doorbell presses and the live audio and video stream. The app uses the Google Smart Device Management API to open the stream and Google Cloud Pub/Sub to receive alerts.</p>
+      <p>When Nest reports motion, a person or a button press, the app requests a one-minute recording and saves a still image from the video. The camera can take several seconds to connect, so a clip may start after the event.</p>
+      <h2>Who can watch</h2>
+      <p>Only authorized household members can watch the feed, review recordings or download clips through a private media library. This information page has no camera controls or public sign-up.</p>
+      <p><a href="/doorbell/privacy/">Privacy policy</a> · <a href="mailto:nathanael.ries@gmail.com">Contact Nathanael Ries</a></p>
+    </div>
+  </article>
+</MainLayout>
